@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wiki": {
+      "command": "hooks/wiki-mcp.sh"
+    }
+  }
+}

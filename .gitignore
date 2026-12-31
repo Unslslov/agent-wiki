@@ -1,0 +1,13 @@
+# Local Obsidian vault. Rebuild with `wiki config`.
+wiki/.obsidian/
+
+# Generated search index, remind counter, and saved sessions.
+# Sessions stay on this machine and are not committed.
+wiki/.wiki/fts.sqlite
+wiki/.wiki/remind.json
+wiki/.wiki/sessions/
+
+# Rust
+/target/
+/wiki/.wiki/mcp-write.lock
+/wiki/**/*.md.mcp-tmp
